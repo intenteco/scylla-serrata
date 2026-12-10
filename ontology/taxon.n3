@@ -1,0 +1,20 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/scylla-serrata> a eco:ArthropodSpecimen ;
+    dct:title "Scylla serrata (Giant Mud Crab)" ;
+    dwc:scientificName "Scylla serrata" ;
+    dwc:vernacularName "Mud crab" ;
+    dwc:order "Decapoda" ;
+    dwc:family "Portunidae" ;
+    eco:bodyPlan "decapod" ;
+    eco:bodyLengthM "0.18"^^xsd:decimal ;
+    eco:spanM "0.18"^^xsd:decimal ;
+    eco:adultMassKg "0.8"^^xsd:decimal ;
+    eco:groundContact "tarsus_or_dactyl_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/scylla-serrata#socket_tarsus_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/scylla-serrata#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/scylla-serrata#socket_display> .

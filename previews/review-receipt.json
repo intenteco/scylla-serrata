@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.13019999861717224,
+      0.06853750348091125,
+      0.10080000013113022
+    ],
+    "bounds_min": [
+      -0.13019999861717224,
+      0.0024999999441206455,
+      -0.08637499809265137
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.46201783418655396,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.03551875054836273,
+      0.007212501019239426
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 35,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.46201783418655396,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 11200,
+    "vertex_count": 5700,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 189696,
+    "path": "\\\\?\\C:\\github\\eco-intent\\scylla-serrata\\dist\\scylla-serrata.10d",
+    "sha256": "2265b908c7711e82f47a3be292bb78c2be7d8569d412aed161478df6246e13e1"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 125189,
+      "camera_distance_applied": 0.46201783418655396,
+      "camera_distance_requested": 0.46201783418655396,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.03551875054836273,
+        0.007212501019239426
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "98b9e913391301ffc8e27f85fc342677c15eb3541a7e5afaeb09294e9f3331f6",
+      "width": 2048
+    },
+    {
+      "bytes": 127772,
+      "camera_distance_applied": 0.46201783418655396,
+      "camera_distance_requested": 0.46201783418655396,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.03551875054836273,
+        0.007212501019239426
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "ec31edc919c687e5a6621c89738efa7f8dbcce6ae3d37611ff6b1b0f212e66ca",
+      "width": 2048
+    },
+    {
+      "bytes": 123321,
+      "camera_distance_applied": 0.46201783418655396,
+      "camera_distance_requested": 0.46201783418655396,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.03551875054836273,
+        0.007212501019239426
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "303dcab3b7fe5a4eaafca7b07b1e517ad0cb35d127ff998ecbdc6aa9542c882a",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-18",
+  "slug": "scylla-serrata",
+  "inspected_by_generator": false
+}
