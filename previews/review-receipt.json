@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 189696,
-    "path": "\\\\?\\C:\\github\\eco-intent\\scylla-serrata\\dist\\scylla-serrata.10d",
+    "path": "\\/?/<workspace>/eco-intent/scylla-serrata/dist/scylla-serrata.10d",
     "sha256": "2265b908c7711e82f47a3be292bb78c2be7d8569d412aed161478df6246e13e1"
   },
   "textures": {

@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/scylla-serrata"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/scylla-serrata"
 "@type": "HypermediaAssetManifest"
 name: "scylla-serrata"
 slug: "scylla-serrata"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:d6cf37fcc0b75a3ff38971d1ca594623e2c0e2748cc37397bf6631dad19d0f1b"
   pre_upgrade_sha256: "d6cf37fcc0b75a3ff38971d1ca594623e2c0e2748cc37397bf6631dad19d0f1b"
+
+spatial_boundaries:
+  aabb_min_m: [-0.1302, 0.0025, -0.0864]
+  aabb_max_m: [0.1302, 0.0685, 0.1008]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
