@@ -19,7 +19,7 @@
       0.03551875054836273,
       0.007212501019239426
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 35,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 11200,
     "vertex_count": 5700,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 189696,
-    "path": "\\/?/<workspace>/eco-intent/scylla-serrata/dist/scylla-serrata.10d",
-    "sha256": "2265b908c7711e82f47a3be292bb78c2be7d8569d412aed161478df6246e13e1"
+    "bytes": 1730624,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\scylla-serrata\\subd\\export\\scylla-serrata-pbr.10d",
+    "sha256": "7c3e58791ac3648d9d4194d6fc82c8f6b78f4329d65be1d08581d32b5bb374a7"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 125189,
+      "bytes": 4794856,
       "camera_distance_applied": 0.46201783418655396,
       "camera_distance_requested": 0.46201783418655396,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "98b9e913391301ffc8e27f85fc342677c15eb3541a7e5afaeb09294e9f3331f6",
+      "sha256": "23145c388c696604ce548f6bf4aff1c792f89582e31232b0953bacf5dbcb88da",
       "width": 2048
     },
     {
-      "bytes": 127772,
+      "bytes": 4776844,
       "camera_distance_applied": 0.46201783418655396,
       "camera_distance_requested": 0.46201783418655396,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "ec31edc919c687e5a6621c89738efa7f8dbcce6ae3d37611ff6b1b0f212e66ca",
+      "sha256": "de71a49f837fd2ab4600f42ce91e74beb76abac8a4b6143d68f8c32d53d56454",
       "width": 2048
     },
     {
-      "bytes": 123321,
+      "bytes": 4762339,
       "camera_distance_applied": 0.46201783418655396,
       "camera_distance_requested": 0.46201783418655396,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "303dcab3b7fe5a4eaafca7b07b1e517ad0cb35d127ff998ecbdc6aa9542c882a",
+      "sha256": "3758c76ae6348eaa70a6dead9f8214aed599dac4ab8994b233eb49d82eca5798",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-18",
-  "slug": "scylla-serrata",
-  "inspected_by_generator": false
+  ]
 }
