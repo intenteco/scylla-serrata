@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1736256,
-    "path": "\\\\?\\C:\\github\\eco-intent\\scylla-serrata\\dist\\scylla-serrata-pbr.10d",
+    "path": "scylla-serrata/dist/scylla-serrata-pbr.10d",
     "sha256": "e3e51021ec1c172b155fceea9da9cd1aa78c36e42551fe9316bd4000d361fe11"
   },
   "textures": {
     "asset_key": "outputs/scylla-serrata-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\scylla-serrata\\dist\\scylla-serrata.hmc",
+    "hmc_path": "scylla-serrata/dist/scylla-serrata.hmc",
     "hmc_sha256": "0d9af40c717fa0f3d64b0938b112eeb22607d3792debf5c0c3866d59fd453f10",
     "requested": 0,
     "resident": 0
